@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahmoud Fathy El-Azizy | Data Analysis & AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--ink:#14213d;--muted:#54607a;--line:#d8deea;--accent:#0f766e;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1729;--card:#18233b;--ink:#eef2fb;--muted:#a9b4cc;--line:#2c3a59;--accent:#4fd1c5;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 Sora,system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:56px 20px}
+h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.15;margin-bottom:12px}
+h2{font-size:1.25rem;margin:48px 0 12px;border-bottom:2px solid var(--line);padding-bottom:6px}
+p,li{color:var(--muted)}
+ul{padding-left:20px}
+a{color:var(--accent);overflow-wrap:anywhere}
+.table{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--accent);width:32%}
+tr:last-child>*{border-bottom:0}
+.photo{width:150px;height:150px;border-radius:50%;object-fit:cover;margin-bottom:20px}
+h3{font-size:1rem;margin-top:16px}
+
+:root{--bg:#f3f8ff;--ink:#0b1f4d;--muted:#475579;--line:#cfe0f7;--accent:#0b57d0}
+@media (prefers-color-scheme:dark){:root{--bg:#081230;--card:#10204a;--ink:#eef4ff;--muted:#b3c2e6;--line:#26407a;--accent:#72aaff}}
+main{max-width:860px}
+header{display:grid;grid-template-columns:1fr auto;gap:8px 24px;align-items:center}
+header .photo{order:2;width:200px;height:200px;border:6px solid var(--accent);margin:0}
+header h1{color:var(--accent)}
+header .table{grid-column:1/-1;order:3}
+h2{background:#0b3d91;color:#fff;border:0;border-radius:99px;padding:6px 20px;width:fit-content}
+ul.path{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+ul.path li{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:14px;text-align:center;color:var(--ink);font-weight:600;font-size:.9rem}
+@media (max-width:600px){header{grid-template-columns:1fr;justify-items:center;text-align:center}header .photo{order:0}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="photo" alt="Mahmoud El-Azizy" src="data:image/jpeg;base64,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">
+    <h1>Mahmoud Fathy Abdelfattah El-Azizy</h1>
+    <p>Information systems graduate, now training in professional data analysis and AI.</p>
+    <div class="table">
+      <table>
+        <tr><th>Focus</th><td>Data analysis and artificial intelligence</td></tr>
+        <tr><th>Training</th><td>Digilians (Digital Pioneers) presidential initiative</td></tr>
+        <tr><th>Graduated</th><td>2026</td></tr>
+        <tr><th>Email</th><td><a href="mailto:mahmoudazizy28@gmail.com">mahmoudazizy28@gmail.com</a></td></tr>
+        <tr><th>LinkedIn</th><td><a href="https://www.linkedin.com/in/mahmoud-elazizy">linkedin.com/in/mahmoud-elazizy</a></td></tr>
+      </table>
+    </div>
+  </header>
+
+  <section>
+    <h2>About me</h2>
+    <p>I recently graduated with a background in management and accounting information systems, and went straight into the Digilians initiative. I’m building my skills in turning data into clear insights that support better decisions.</p>
+  </section>
+
+  <section>
+    <h2>Education and training</h2>
+    <h3>Professional Data Analysis and AI</h3>
+    <p>Digilians (Digital Pioneers) presidential initiative, 2026 to present</p>
+    <h3>Graduate, class of 2026</h3>
+    <p>Delta Higher Institute for Management and Accounting Information Systems, Mansoura</p>
+  </section>
+
+  <section>
+    <h2>Learning path</h2>
+    <ul class="path">
+      <li>Data analytics fundamentals</li>
+      <li>Excel for data analysis</li>
+      <li>SQL and database management</li>
+      <li>Python for data analysis</li>
+      <li>Statistics and data interpretation</li>
+      <li>Data cleaning and preparation</li>
+      <li>Data visualization and dashboards</li>
+      <li>Power BI and reporting</li>
+      <li>Analytical thinking and data-driven decision making</li>
+    </ul>
+  </section>
+
+  <!-- Add projects here, then remove these comment marks
+  <section>
+    <h2>Projects</h2>
+    <h3>Project name</h3>
+    <p>The question, the data, the tools you used, and what you found.</p>
+    <a href="https://github.com/USERNAME/REPO">View on GitHub</a>
+  </section>
+  -->
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:mahmoudazizy28@gmail.com">mahmoudazizy28@gmail.com</a><br>
+    Phone: <a href="tel:01000294543">01000294543</a><br>
+    LinkedIn: <a href="https://www.linkedin.com/in/mahmoud-elazizy">linkedin.com/in/mahmoud-elazizy</a></p>
+  </section>
+</main>
+</body>
+</html>
